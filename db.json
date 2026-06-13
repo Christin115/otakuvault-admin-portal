@@ -1,0 +1,53 @@
+{
+  "store_info": [
+    {
+      "id": "1",
+      "name": "OtakuVault",
+      "description": "Premium Anime Merchandise",
+      "phone": "555-OTAKU"
+    }
+  ],
+  "products": [
+    {
+      "id": "1",
+      "name": "Luffy Figure",
+      "anime": "One Piece",
+      "price": 49.99,
+      "stock": 12,
+      "description": "Gear 5 collectible figure"
+    },
+    {
+      "id": "2",
+      "name": "Gojo Hoodie",
+      "anime": "Jujutsu Kaisen",
+      "price": 39.99,
+      "stock": 8,
+      "description": "Oversized premium hoodie"
+    },
+    {
+      "id": "3",
+      "name": "Attack Titan Poster",
+      "anime": "Attack on Titan",
+      "price": 14.99,
+      "stock": 30,
+      "description": "24x36 wall poster"
+    },
+    {
+      "name": "Kenichi Figure",
+      "anime": "Kenichi",
+      "description": "Figure of Kenichi doing his strongest combo no.1",
+      "price": 35,
+      "stock": 30,
+      "id": "gUbx0sjodhA"
+    },
+    {
+      "name": "Kenichi Figure",
+      "anime": "Kenichi",
+      "description": "Figure of Kenichi doing his strongest combo no.1",
+      "price": 35,
+      "stock": 30,
+      "id": "nRVQ8AKNMHU"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
